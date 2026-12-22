@@ -1,0 +1,40 @@
+; Engine configuration file.
+; Tetris — a self-contained Godot 4 game.
+
+config_version=5
+
+[application]
+
+config/name="Art Deco Tetris"
+config/description="A polished, fully playable Tetris game with SRS rotation and generated audio."
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.0", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1122
+window/size/viewport_height=1402
+window/size/window_width_override=640
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.018, 0.027, 0.085, 1)
+
+[audio]
+
+driver/enable_input=false
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false
+
+[gui]
+
+theme/default_font_multichannel_signed_distance_field=true
